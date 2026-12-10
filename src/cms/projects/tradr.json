@@ -1,39 +1,47 @@
 {
   "name": "TRADR",
   "order": 50,
-  "title": "Connecting buyers, sellers and delivery",
+  "title": "A trusted online marketplace for commerce in Ghana",
   "status": "Client project",
-  "statusNote": "",
+  "statusNote": "Merchant waitlist live",
   "category": "client",
   "featured": false,
   "url": "https://tradr-aimp-a7wx.vercel.app",
   "page": "",
   "illustration": "tradr",
-  "shots": {},
-  "description": "A marketplace built for a client, bringing buyers, sellers, payments and delivery coordination together in one platform.",
+  "shots": {
+    "desktop": "/src/assets/work/tradr/shots/desktop.png",
+    "mobile": "/src/assets/work/tradr/shots/mobile.png"
+  },
+  "description": "The launch site and merchant waitlist for Tradr, an online marketplace made in Ghana, with protected payments through TradrVault and city delivery by Tripps.",
   "areas": [
     "Marketplace",
-    "Logistics",
-    "Payments"
+    "Protected payments",
+    "Delivery"
   ],
-  "summary": "A client marketplace connecting buyers, sellers, payments and delivery.",
+  "summary": "The launch site and merchant waitlist for Tradr, a trusted online marketplace made in Ghana.",
   "overview": [
-    "TRADR is a marketplace project we worked on for a client. It brings the people and steps of a transaction into one place: buyers, sellers, payments and the coordination of delivery."
+    "Tradr is an online marketplace for commerce, made in Ghana by AIPM Tradr LTD, that helps local businesses sell nationwide. ZIIV designed and built its launch site and merchant waitlist ahead of opening.",
+    "The site explains how Tradr works for merchants: a free storefront, a dashboard for the day’s sales, orders and stock, TradrVault holding each payment until delivery is confirmed, and Tripps delivering orders across the city. Merchants join the waitlist by telling Tradr what they sell and where they sell today."
   ],
   "scope": [
     {
-      "name": "Buyers and sellers",
-      "text": "A marketplace where both sides of a sale meet."
+      "name": "Merchant storefronts",
+      "text": "A free storefront with a dashboard for today’s sales, orders and stock."
     },
     {
-      "name": "Payments",
-      "text": "Handling payment as part of the purchase flow."
+      "name": "TradrVault",
+      "text": "The buyer pays, the vault holds the money, and the merchant is paid once delivery is confirmed."
     },
     {
-      "name": "Delivery coordination",
-      "text": "Organising how orders reach buyers."
+      "name": "Tripps delivery",
+      "text": "City delivery that takes each order from the merchant’s shelf to the buyer’s door."
+    },
+    {
+      "name": "Merchant waitlist",
+      "text": "Sign-up by business, categories and town, with a portal for merchants on the list."
     }
   ],
-  "standing": "Delivered as client work.",
-  "ownership": "A client project. TRADR belongs to our client."
+  "standing": "The launch site and merchant waitlist are live. The marketplace opens to merchants at launch.",
+  "ownership": "A client project. Tradr, TradrVault and Tripps belong to AIPM Tradr LTD."
 }
